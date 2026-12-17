@@ -1,0 +1,452 @@
+[
+    {
+        "title": "ვეფხისტყაოსანი",
+        "author": "შოთა რუსთაველი",
+        "year": 1712,
+        "genre": "poetry",
+        "pages": 216,
+        "price": 24.99,
+        "in_stock": true
+    },
+    {
+        "title": "კაცია-ადამიანი?!",
+        "author": "ილია ჭავჭავაძე",
+        "year": 1863,
+        "genre": "novel",
+        "pages": 96,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "ჯაყოს ხიზნები",
+        "author": "მიხეილ ჯავახიშვილი",
+        "year": 1925,
+        "genre": "novel",
+        "pages": 320,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "მთვარის მოტაცება",
+        "author": "კონსტანტინე გამსახურდია",
+        "year": 1935,
+        "genre": "novel",
+        "pages": 380,
+        "price": 14.99,
+        "in_stock": false
+    },
+    {
+        "title": "მე, ბებია, ილიკო და ილარიონი",
+        "author": "ნოდარ დუმბაძე",
+        "year": 1960,
+        "genre": "novel",
+        "pages": 256,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "დათა თუთაშხია",
+        "author": "ჭაბუა ამირეჯიბი",
+        "year": 1973,
+        "genre": "novel",
+        "pages": 544,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "1984",
+        "author": "George Orwell",
+        "year": 1949,
+        "genre": "dystopian",
+        "pages": 328,
+        "price": 24.99,
+        "in_stock": true
+    },
+    {
+        "title": "Animal Farm",
+        "author": "George Orwell",
+        "year": 1945,
+        "genre": "dystopian",
+        "pages": 112,
+        "price": 9.99,
+        "in_stock": false
+    },
+    {
+        "title": "Brave New World",
+        "author": "Aldous Huxley",
+        "year": 1932,
+        "genre": "dystopian",
+        "pages": 288,
+        "price": 12.49,
+        "in_stock": true
+    },
+    {
+        "title": "Fahrenheit 451",
+        "author": "Ray Bradbury",
+        "year": 1953,
+        "genre": "dystopian",
+        "pages": 194,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "The Hobbit",
+        "author": "J.R.R. Tolkien",
+        "year": 1937,
+        "genre": "fantasy",
+        "pages": 310,
+        "price": 14.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Fellowship of the Ring",
+        "author": "J.R.R. Tolkien",
+        "year": 1954,
+        "genre": "fantasy",
+        "pages": 423,
+        "price": 17.49,
+        "in_stock": false
+    },
+    {
+        "title": "Dune",
+        "author": "Frank Herbert",
+        "year": 1965,
+        "genre": "sci-fi",
+        "pages": 612,
+        "price": 17.49,
+        "in_stock": true
+    },
+    {
+        "title": "Foundation",
+        "author": "Isaac Asimov",
+        "year": 1951,
+        "genre": "sci-fi",
+        "pages": 255,
+        "price": 17.49,
+        "in_stock": true
+    },
+    {
+        "title": "The Left Hand of Darkness",
+        "author": "Ursula K. Le Guin",
+        "year": 1969,
+        "genre": "sci-fi",
+        "pages": 304,
+        "price": 17.49,
+        "in_stock": true
+    },
+    {
+        "title": "The Hitchhiker's Guide to the Galaxy",
+        "author": "Douglas Adams",
+        "year": 1979,
+        "genre": "sci-fi",
+        "pages": 224,
+        "price": 9.99,
+        "in_stock": false
+    },
+    {
+        "title": "Pride and Prejudice",
+        "author": "Jane Austen",
+        "year": 1813,
+        "genre": "classic",
+        "pages": 432,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Jane Eyre",
+        "author": "Charlotte Brontë",
+        "year": 1847,
+        "genre": "classic",
+        "pages": 500,
+        "price": 17.49,
+        "in_stock": true
+    },
+    {
+        "title": "Wuthering Heights",
+        "author": "Emily Brontë",
+        "year": 1847,
+        "genre": "classic",
+        "pages": 416,
+        "price": 17.49,
+        "in_stock": true
+    },
+    {
+        "title": "Great Expectations",
+        "author": "Charles Dickens",
+        "year": 1861,
+        "genre": "classic",
+        "pages": 544,
+        "price": 22.49,
+        "in_stock": false
+    },
+    {
+        "title": "Les Misérables",
+        "author": "Victor Hugo",
+        "year": 1862,
+        "genre": "classic",
+        "pages": 1488,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "Crime and Punishment",
+        "author": "Fyodor Dostoevsky",
+        "year": 1866,
+        "genre": "classic",
+        "pages": 576,
+        "price": 14.99,
+        "in_stock": true
+    },
+    {
+        "title": "War and Peace",
+        "author": "Leo Tolstoy",
+        "year": 1869,
+        "genre": "classic",
+        "pages": 1296,
+        "price": 12.49,
+        "in_stock": true
+    },
+    {
+        "title": "Anna Karenina",
+        "author": "Leo Tolstoy",
+        "year": 1878,
+        "genre": "classic",
+        "pages": 864,
+        "price": 17.49,
+        "in_stock": false
+    },
+    {
+        "title": "The Master and Margarita",
+        "author": "Mikhail Bulgakov",
+        "year": 1967,
+        "genre": "novel",
+        "pages": 480,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Stranger",
+        "author": "Albert Camus",
+        "year": 1942,
+        "genre": "novel",
+        "pages": 123,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Trial",
+        "author": "Franz Kafka",
+        "year": 1925,
+        "genre": "novel",
+        "pages": 288,
+        "price": 12.49,
+        "in_stock": true
+    },
+    {
+        "title": "The Old Man and the Sea",
+        "author": "Ernest Hemingway",
+        "year": 1952,
+        "genre": "novel",
+        "pages": 127,
+        "price": 12.49,
+        "in_stock": false
+    },
+    {
+        "title": "The Great Gatsby",
+        "author": "F. Scott Fitzgerald",
+        "year": 1925,
+        "genre": "novel",
+        "pages": 180,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "To Kill a Mockingbird",
+        "author": "Harper Lee",
+        "year": 1960,
+        "genre": "novel",
+        "pages": 336,
+        "price": 9.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Catcher in the Rye",
+        "author": "J.D. Salinger",
+        "year": 1951,
+        "genre": "novel",
+        "pages": 277,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "Of Mice and Men",
+        "author": "John Steinbeck",
+        "year": 1937,
+        "genre": "novel",
+        "pages": 107,
+        "price": 14.99,
+        "in_stock": false
+    },
+    {
+        "title": "Moby-Dick",
+        "author": "Herman Melville",
+        "year": 1851,
+        "genre": "adventure",
+        "pages": 635,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Adventures of Huckleberry Finn",
+        "author": "Mark Twain",
+        "year": 1884,
+        "genre": "adventure",
+        "pages": 366,
+        "price": 14.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Little Prince",
+        "author": "Antoine de Saint-Exupéry",
+        "year": 1943,
+        "genre": "fantasy",
+        "pages": 96,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Don Quixote",
+        "author": "Miguel de Cervantes",
+        "year": 1605,
+        "genre": "adventure",
+        "pages": 1056,
+        "price": 24.99,
+        "in_stock": false
+    },
+    {
+        "title": "One Hundred Years of Solitude",
+        "author": "Gabriel García Márquez",
+        "year": 1967,
+        "genre": "novel",
+        "pages": 417,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Alchemist",
+        "author": "Paulo Coelho",
+        "year": 1988,
+        "genre": "novel",
+        "pages": 208,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Norwegian Wood",
+        "author": "Haruki Murakami",
+        "year": 1987,
+        "genre": "novel",
+        "pages": 296,
+        "price": 14.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Name of the Rose",
+        "author": "Umberto Eco",
+        "year": 1980,
+        "genre": "mystery",
+        "pages": 536,
+        "price": 19.99,
+        "in_stock": false
+    },
+    {
+        "title": "Perfume",
+        "author": "Patrick Süskind",
+        "year": 1985,
+        "genre": "mystery",
+        "pages": 263,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "Harry Potter and the Philosopher's Stone",
+        "author": "J.K. Rowling",
+        "year": 1997,
+        "genre": "fantasy",
+        "pages": 223,
+        "price": 24.99,
+        "in_stock": true
+    },
+    {
+        "title": "Murder on the Orient Express",
+        "author": "Agatha Christie",
+        "year": 1934,
+        "genre": "mystery",
+        "pages": 256,
+        "price": 19.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Hound of the Baskervilles",
+        "author": "Arthur Conan Doyle",
+        "year": 1902,
+        "genre": "mystery",
+        "pages": 256,
+        "price": 19.99,
+        "in_stock": false
+    },
+    {
+        "title": "Dracula",
+        "author": "Bram Stoker",
+        "year": 1897,
+        "genre": "horror",
+        "pages": 418,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Frankenstein",
+        "author": "Mary Shelley",
+        "year": 1818,
+        "genre": "horror",
+        "pages": 280,
+        "price": 9.99,
+        "in_stock": true
+    },
+    {
+        "title": "The Picture of Dorian Gray",
+        "author": "Oscar Wilde",
+        "year": 1890,
+        "genre": "horror",
+        "pages": 254,
+        "price": 14.99,
+        "in_stock": true
+    },
+    {
+        "title": "Twenty Thousand Leagues Under the Seas",
+        "author": "Jules Verne",
+        "year": 1870,
+        "genre": "adventure",
+        "pages": 448,
+        "price": 9.99,
+        "in_stock": false
+    },
+    {
+        "title": "Robinson Crusoe",
+        "author": "Daniel Defoe",
+        "year": 1719,
+        "genre": "adventure",
+        "pages": 320,
+        "price": 22.49,
+        "in_stock": true
+    },
+    {
+        "title": "Gulliver's Travels",
+        "author": "Jonathan Swift",
+        "year": 1726,
+        "genre": "adventure",
+        "pages": 352,
+        "price": 14.99,
+        "in_stock": true
+    }
+]

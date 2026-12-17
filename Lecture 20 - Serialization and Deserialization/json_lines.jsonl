@@ -1,0 +1,3 @@
+{"event":"login","user":"alice", "ts":"2024-10-15T09:00:01"}
+{"event":"search","user":"alice", "ts":"2024-10-15T09:00:05", "query":"python"}
+{"event":"logout","user":"alice", "ts":"2024-10-15T09:45:12"}
